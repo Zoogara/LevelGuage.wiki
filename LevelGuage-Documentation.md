@@ -5,6 +5,6 @@ The hardware is quite simple, an ESP32, a MPU6050 breakout from Sparkfun or a nu
 
 ### Basic Circuit 
 
-
+![Circuit](https://www.dropbox.com/s/n1mpl9ii5rvezfs/Circuit.png?dl=0)
 
 

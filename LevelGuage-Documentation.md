@@ -25,4 +25,5 @@ When powered on the ESP32 creates a standalone access point, then initialises th
 
 Connect to the WiFi network LEVEL on your smartphone, the open a browser and browse to http://192.168.4.1, the interface will be displayed.
 
-A number of icons are included in the package - if you save the webpage as a desktop shortcut on most smartphone platforms the shortcut should be represented by the LevelGuage icon: ![Icon](https://www.dropbox.com/s/s5u682a9tz7q6wy/apple-touch-icon.png?raw=1)
+A number of icons are included in the package - if you save the webpage as a desktop shortcut on most smartphone platforms the shortcut should be represented by the LevelGuage icon: 
+![Icon](https://www.dropbox.com/s/s5u682a9tz7q6wy/apple-touch-icon.png?raw=1)

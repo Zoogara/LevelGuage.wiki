@@ -54,7 +54,7 @@ This performs the following functions:
 * Creates a standalone WiFi Access Point to allow connection of a smartphone or tablet
 * Initialises the MPU6050
 * Reads the saved calibration data from a SPIFFS partition
-* Creates a web server instance to serve the web interface from the SPIFFS portion
+* Creates a web server instance to serve the web interface from the SPIFFS partition
 * Creates a web socket connection that will receive either a request for roll and pitch data, or will receive a calibration request
 
 #### in

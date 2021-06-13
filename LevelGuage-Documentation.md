@@ -26,4 +26,15 @@ When powered on the ESP32 creates a standalone access point, then initialises th
 Connect to the WiFi network LEVEL on your smartphone, the open a browser and browse to http://192.168.4.1, the interface will be displayed.
 
 A number of icons are included in the package - if you save the webpage as a desktop shortcut on most smartphone platforms the shortcut should be represented by the LevelGuage icon: 
+
 ![Icon](https://www.dropbox.com/s/s5u682a9tz7q6wy/apple-touch-icon.png?raw=1)
+
+When the hardware is mounted in a suitable case, place on a level surface and perform calibration.
+
+![Calibrate](https://www.dropbox.com/s/tx7y9yzaj4q3w55/Calibrate.jpg?raw=1)
+
+Calibration performs a number of functions:
+
+* Adjusts the "dead zone" or "level zone".  This a a value that indicates what is a acceptable tilt range that will still be considered level.  There are seperate values for roll and pitch.  In the example above the software will consider roll angles between plus or minus 0.5 degrees as level and pitch angles in the range of plus or minus 1.2 degrees as level.  When the detected angles of the caravan fall within these ranges the background of the image will turn green (see examples above and below).
+* Sets the wheelbase of the vehicle.  This is measured from the outside of the tires and is used to calculate the height adjustment required to make the vehicle level.
+* Sets the zero position for the measurements.  Make sure that the vehicle is on a level surface (both pitch and roll).  Any tilt will render the device inaccurate.  This can be done on a known level surface outside the vehicle before mounting.  Note that in an upcoming version this action will be optional, you will be able to set the level zones and wj=heelbase without zeroing the gauge.

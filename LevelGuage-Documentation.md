@@ -15,4 +15,4 @@ There are plenty of references and examples available for connecting and using t
 
 The interface is written to emulate the variety of purpose built RV and caravan levellers available.  The goal was to have a finished product that worked out cheaper than the $AU250 or more that these sell for.  The finished level gauge, mounted in a metal case with LiPo battery was approx $AU120.
 
-![Case](https://www.dropbox.com/s/dchqu3wvauinhsi/20210613_134005.jpg?eaw=1)
+![Case](https://www.dropbox.com/s/dchqu3wvauinhsi/20210613_134005.jpg?raw=1)

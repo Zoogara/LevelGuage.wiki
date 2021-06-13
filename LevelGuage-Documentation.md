@@ -37,4 +37,26 @@ Calibration performs a number of functions:
 
 * Adjusts the "dead zone" or "level zone".  This a a value that indicates what is a acceptable tilt range that will still be considered level.  There are seperate values for roll and pitch.  In the example above the software will consider roll angles between plus or minus 0.5 degrees as level and pitch angles in the range of plus or minus 1.2 degrees as level.  When the detected angles of the caravan fall within these ranges the background of the image will turn green (see examples above and below).
 * Sets the wheelbase of the vehicle.  This is measured from the outside of the tires and is used to calculate the height adjustment required to make the vehicle level.
-* Sets the zero position for the measurements.  Make sure that the vehicle is on a level surface (both pitch and roll).  Any tilt will render the device inaccurate.  This can be done on a known level surface outside the vehicle before mounting.  Note that in an upcoming version this action will be optional, you will be able to set the level zones and wheelbase without zeroing the gauge.
+* Sets the zero position for the measurements.  Make sure that the vehicle is on a level surface (both pitch and roll).  Any tilt will render the device inaccurate.  This can be done on a known level surface outside the vehicle before mounting.  Note that in an upcoming version this action will be optional, you will be able to set the level zones and wheelbase without zeroing the gauge.  This is currently available in the Dev stream for download but hasn't been tested.
+
+### Note regarding mounting
+
+Ensure when mounting the device to place it in the correct orientation, i.e. when you raise the front of the dices the image on the pitch angle responds correctly.
+
+### Software
+
+The software has extensive comments - only the broad functions will be covered here.  Library and other requirements are covered in the ReadMe file.
+
+#### LevelGuage.ino
+
+This performs the following functions:
+
+* Creates a standalone WiFi Access Point to allow connection of a smartphone or tablet
+* Initialises the MPU6050
+* Reads the saved calibration data from a SPIFFS partition
+* Creates a web server instance to serve the web interface from the SPIFFS portion
+* Creates a web socket connection that will receive either a request for roll and pitch data, or will receive a calibration request
+
+#### in
+
+

@@ -15,7 +15,9 @@ There are plenty of references and examples available for connecting and using t
 
 ![Interface](https://www.dropbox.com/s/crtm2t1ajzf0lm2/ExampleTilt.jpg?raw=1)
 
-The interface is written to emulate the variety of purpose built RV and caravan levellers available.  The goal was to have a finished product that worked out cheaper than the $AU250 or more that these sell for.  The finished level gauge, mounted in a metal case with LiPo battery was approx $AU120.
+The interface is written to emulate the variety of purpose built RV and caravan levellers available.  The goal was to have a finished product that worked out cheaper than the $AU250 or more that these sell for.  The finished level gauge, mounted in a metal case with LiPo battery was approximately $AU120.
+
+Using parts from eBay, mounting in a plastic bulkhead can and powering from a 12VDC phone charger rather than internal battery, you should be able to build this for about $AU35.
 
 ![Case](https://www.dropbox.com/s/dchqu3wvauinhsi/20210613_134005.jpg?raw=1)
 

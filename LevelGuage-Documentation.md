@@ -9,7 +9,7 @@ The software was specifically written to allow me to level my caravan when trave
 
 ![Circuit](https://www.dropbox.com/s/n1mpl9ii5rvezfs/Circuit.png?raw=1)
 
-There are plenty of references and examples available for connecting and using this device.
+There are plenty of references and examples available for connecting and using the MPU6050.
 
 ### Interface & Build
 

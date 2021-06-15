@@ -59,6 +59,33 @@ This performs the following functions:
 * Creates a web server instance to serve the web interface from the SPIFFS partition
 * Creates a web socket connection that will receive either a request for roll and pitch data, or will receive a calibration request
 
-#### in
+#### index.html
+
+* Configures icons for various platforms - thanks to https://realfavicongenerator.net/
+* Sets up grid which will contain the canvas objects to draw images and text
+* Displays the web form for doing calibration
+* Executes the main script 
+
+### script.js
+
+This is a function driven piece of JavaScript which does most of the heavy lifting for this app:
+
+* Sets up canvases and the images to load into them
+* Initialises all the calibration variables
+* On page load resizes the canvas objects to fit the window / cards
+* Opens the web socket connection
+
+Once the web socket connection is opened the app will request an update from the ESP32 server every 300 milliseconds.  This is often enough to class as "real time" updates, and since the MPU6050 frequency is set to 5Hz it will only have new data available 5 times a second anyhow, so updating more often would be a waste of resources.
+
+Requests for updates are asynchronous - the app will not wait for data after a request.  All messaging is handled by web socket events.  The app:
+
+* Receives an update via the web socket. Any update includes the current calibration data plus the current roll and pitch data
+* Calculates height adjustment figures
+* Draws the rotated images and updates the associated text
+
+The final function is used to validate the calibration form data and the the calibration web socket message.
+
+
+
 
 

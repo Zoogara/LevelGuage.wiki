@@ -45,7 +45,7 @@ Calibration performs a number of functions:
 
 ### Note regarding mounting
 
-Ensure when mounting the device to place it in the correct orientation, i.e. when you raise the front of the dices the image on the pitch angle responds correctly.
+Ensure when mounting the device to place it in the correct orientation, i.e. when you raise the front of the device the image on the pitch angle responds correctly.
 
 ### Software
 

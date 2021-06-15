@@ -17,6 +17,8 @@ There are plenty of references and examples available for connecting and using t
 
 The interface is written to emulate the variety of purpose built RV and caravan levellers available.  The goal was to have a finished product that worked out cheaper than the $AU250 or more that these sell for.  The finished level gauge, mounted in a metal case with LiPo battery was approximately $AU120.
 
+There are software only apps that require 2 mobile phones to work (one in the van, one in the car) but if there were two of us I wouldn't need the app :) - thus the hardware based solution.
+
 Using parts from eBay or from a supplier like Altronics, mounting in a plastic bulkhead case and powering from a 12VDC phone charger rather than internal battery, you should be able to build this for about $AU35-70
 
 ![Case](https://www.dropbox.com/s/dchqu3wvauinhsi/20210613_134005.jpg?raw=1)

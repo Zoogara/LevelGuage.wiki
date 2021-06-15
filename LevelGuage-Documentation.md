@@ -66,7 +66,7 @@ This performs the following functions:
 * Displays the web form for doing calibration
 * Executes the main script 
 
-### script.js
+#### script.js
 
 This is a function driven piece of JavaScript which does most of the heavy lifting for this app:
 

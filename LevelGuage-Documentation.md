@@ -13,9 +13,9 @@ There are plenty of references and examples available for connecting and using t
 
 ### Interface & Build
 
-![Interface](https://www.dropbox.com/s/crtm2t1ajzf0lm2/ExampleTilt.jpg?raw=1)
+![Interface](https://www.dropbox.com/s/8eailamil6nfiux/ExampleTilt_1_1.jpg?raw=1)
 
-The interface is written to emulate the variety of purpose built RV and caravan levellers available.  The goal was to have a finished product that worked out cheaper than the $AU250 or more that these sell for.  The finished level gauge, mounted in a metal case with LiPo battery was approximately $AU120.
+The interface is written to emulate the variety of purpose built RV and caravan levellers available.  The goal was to have a finished product that worked out cheaper than the $AU250 or more that these sell for.  The finished level gauge, mounted in a metal case with LiPo battery was approximately $AU100.
 
 There are software only apps that require 2 mobile phones to work (one in the van, one in the car) but if there were two of us I wouldn't need the app :) - thus the hardware based solution.
 
@@ -35,13 +35,15 @@ A number of icons are included in the package - if you save the webpage as a des
 
 When the hardware is mounted in a suitable case, place on a level surface and perform calibration.
 
-![Calibrate](https://www.dropbox.com/s/tx7y9yzaj4q3w55/Calibrate.jpg?raw=1)
+![Calibrate](https://www.dropbox.com/s/5ra1yes5b188owp/Calibrate_1_1.jpg?raw=1)
 
 Calibration performs a number of functions:
 
 * Adjusts the "dead zone" or "level zone".  This a a value that indicates what is a acceptable tilt range that will still be considered level.  There are seperate values for roll and pitch.  In the example above the software will consider roll angles between plus or minus 0.5 degrees as level and pitch angles in the range of plus or minus 1.2 degrees as level.  When the detected angles of the caravan fall within these ranges the background of the image will turn green (see examples above and below).
-* Sets the wheelbase of the vehicle.  This is measured from the outside of the tires and is used to calculate the height adjustment required to make the vehicle level.
+* Sets the wheelbase and drawbar length of the vehicle.  Wheelbase is measured from the outside of the tires and is used to calculate the height adjustment required to make the vehicle level.  Drawbar length is used to determine if the jockey wheel needs to be raised or lowered and by how much.  Measured from the axle (or between the two axles for tandem wheels) to the jockey wheel.  Both measurements are in whole cm.
 * Sets the zero position for the measurements.  Make sure that the vehicle is on a level surface (both pitch and roll).  Any tilt will render the device inaccurate.  This can be done on a known level surface outside the vehicle before mounting.  Note that in an upcoming version this action will be optional, you will be able to set the level zones and wheelbase without zeroing the gauge.  This is currently available in the Dev stream for download but hasn't been tested.
+
+![Level](https://www.dropbox.com/s/y6bet9axlc7e0zn/ExampleLevel_1_1.jpg?raw=1)
 
 ### Note regarding mounting
 
@@ -85,7 +87,7 @@ Requests for updates are asynchronous - the app will not wait for data after a r
 * Calculates height adjustment figures
 * Draws the rotated images and updates the associated text
 
-The final function is used to validate the calibration form data and the the calibration web socket message.
+The final function is used to validate the calibration form data and send the the calibration web socket message.
 
 
 

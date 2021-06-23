@@ -27,3 +27,9 @@ The Arduino IDE comes with the WiFi library needed for this project pre-installe
 4. Search for esp32 and choose Install for board "esp32 by Espressif Systems"
 
    ![](https://www.dropbox.com/s/5wzzeobghntrwzd/ESP32Install.png?raw=1)
+
+## Install the SPIFFS add-on Tools
+
+Random Nerd Tutorials has an excellent instruction page for installing the SPIFFS file system uploader.  Follow the instructions at https://randomnerdtutorials.com/install-esp32-filesystem-uploader-arduino-ide/, the only concern I had was that the tools folder did not exist, so had to be manually created.
+
+## Install the Libraries

@@ -33,3 +33,7 @@ The Arduino IDE comes with the WiFi library needed for this project pre-installe
 Random Nerd Tutorials has an excellent instruction page for installing the SPIFFS file system uploader.  Follow the instructions at https://randomnerdtutorials.com/install-esp32-filesystem-uploader-arduino-ide/, the only concern I had was that the tools folder did not exist, so had to be manually created.
 
 ## Install the Libraries
+
+Adafruit MPU6050, Arduino_JSON and ESPmDNS can be installed from the standard Arduino library repository using Library Manager.  Select Tools | Manage Libraries... and search for and install each of the 3 libraries.
+
+   ![Library Manager](https://www.dropbox.com/s/mlwpc7pfu9vdt8o/LibraryManager.png?dl=0)

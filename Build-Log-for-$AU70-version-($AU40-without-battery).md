@@ -49,4 +49,10 @@ Download and unzip the project from https://github.com/Zoogara/LevelGuage.  When
 
 # Assemble the Hardware
 
+## ESP32
 
+I use the ESP32Thing from SparkFun for all my battery powered ESP32 projects.  It has a built in battery charging circuit and good battery life, as well as having very low current draw in sleep mode (not relevant for this project).
+
+![ESP32Thing](https://www.dropbox.com/s/jlbaad4s4epuhq3/ESP32thing.jpg?raw=1)
+
+I sourced mine from [Core Electronics](https://core-electronics.com.au/sparkfun-esp32-thing.html) for $35AU.  Any other ESP32 would be suitable as long as it supported running from a battery.  

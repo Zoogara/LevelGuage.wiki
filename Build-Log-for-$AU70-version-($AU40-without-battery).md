@@ -37,7 +37,6 @@ Random Nerd Tutorials has an excellent instruction page for installing the SPIFF
 Adafruit MPU6050, Arduino_JSON and ESPmDNS can be installed from the standard Arduino library repository using Library Manager.  Select Tools | Manage Libraries... and search for and install each of the 3 libraries.
 
    ![Library Manager](https://www.dropbox.com/s/mlwpc7pfu9vdt8o/LibraryManager.png?raw=1)
-
 For the other 2 libraries, download the zip files from the Github links https://github.com/me-no-dev/ESPAsyncWebServer and https://github.com/me-no-dev/AsyncTCP
 
    ![Download Zip](https://www.dropbox.com/s/dckg4gi8dk9xfkm/DownloadZip.png?raw=1)

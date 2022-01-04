@@ -45,4 +45,8 @@ Import these libraries into Arduino (Sketch | Include Library | Add .ZIP Library
 
 ## Download the source and supporting files for this project
 
+Download and unzip the project from https://github.com/Zoogara/LevelGuage.  When you unzip the folder make sure to remove -main from the name of the folder - the folder name "LevelGuage" will need to match theme of the Arduino .INO file for it to be opened in the Arduino IDE.
+
+# Assemble the Hardware
+
 
